@@ -4,7 +4,7 @@
 </div>
 
 ## 📎 About Me
-- Incoming MSCS @ Brooklyn
+- Incoming MSCS @ Brooklyn College
 - Self-taught developer in Python, Java, JavaScript, C, C++, and C#.
 - Worked on real production software, stabilized dashboard, and provided cross-platform accessibility for a non-profit at Uptown & Boogie.
 - Automated payment workflows, reaching greater productivity at IBM
