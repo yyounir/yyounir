@@ -89,6 +89,7 @@
 ![MatplotLib](https://img.shields.io/badge/MatplotLib-002500.svg?style=flat&logo=python&logoColor=white) 
 ![Seaborn](https://img.shields.io/badge/Seaborn-002500.svg?style=flat&logo=pandas&logoColor=white) 
 ![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-002500.svg?style=flat&logo=PyTorch&logoColor=white)
+![R](https://img.shields.io/badge/R-002500.svg?style=flat&logo=R&logoColor=white)
 
 ### Dev Tools
 ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-002500.svg?style=flat&logo=githubcopilot&logoColor=white) 
