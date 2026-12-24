@@ -16,9 +16,9 @@
 
 ![GitHub Streak (Updates Every 24 Hours) ](https://github-readme-streak-stats-three-liart.vercel.app/?user=yyounir&theme=chartreuse-dark&hide_border=true&border_radius=30)
 
-<!-- [![Coding Activity (Updates typically every 4 hours, based on a default cache maximum age of 14,400 seconds.)](https://github-readme-stats-iota-eight-74.vercel.app/api/wakatime?username=yyounir&layout=compact&custom_title=Coding%20Activity&theme=chartreuse-dark&hide_border=true&border_radius=30)](https://wakatime.com/@yyounir)
+[![Coding Activity (Updates typically every 4 hours, based on a default cache maximum age of 14,400 seconds.)](https://github-readme-stats-iota-eight-74.vercel.app/api/wakatime?username=yyounir&layout=compact&custom_title=Coding%20Activity&theme=chartreuse-dark&hide_border=true&border_radius=30)](https://wakatime.com/@yyounir)
 
-### Total Coding Activity
+<!-- ### Total Coding Activity
 [![wakatime](https://wakatime.com/badge/user/11bf52b4-78d9-4e67-93a6-d64048949c55.svg?color=0f1418&labelColor=00fa00)](https://wakatime.com/@11bf52b4-78d9-4e67-93a6-d64048949c55)
 
 <sub>(Since June 16th, 2026)</sub> -->
